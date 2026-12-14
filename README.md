@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/denoising.gif" width="900" alt="Ruchir Tidke's name resolves from scattered fragments as an illustrative loss curve reaches its minimum">
+  <img src="./assets/denoising.gif" width="900" alt="Ruchir Tidke · LLMs, reinforcement learning, and agents. His name resolves as an illustrative loss curve descends.">
 </p>
 
 # Hello, I’m Ruchir Tidke
@@ -8,9 +8,9 @@
 
 ## About me
 
-**AI engineering · LLM systems, agents, retrieval, evals, and robot learning**
+**AI Engineer · LLM training and post-training · Reinforcement learning · Agent systems**
 
-I’m an AI engineer, builder, and researcher working across the LLM stack. I’m interested in how models find evidence, decide when to act, and use memory when the current observation leaves something out.
+I build AI systems across model training, evaluation, and deployment. I’m interested in how training data and objectives shape an LLM, how policies improve from feedback, and how to evaluate models once they start taking actions.
 
 [Email](mailto:ruchirtidke@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ruchir-tidke/) · [Portfolio](https://ruchirtidke.tech)
 
@@ -27,20 +27,21 @@ I’m an AI engineer, builder, and researcher working across the LLM stack. I’
 
 ## What I’m exploring
 
-- **Agentic retrieval.** When should an agent reformulate a query, retrieve again, or stop and answer with the evidence it has?
-- **Memory for robot policies.** Which observations matter later in a long task, and can an event gate retain them without carrying every frame forward?
-- **Retrieval evaluation.** Where do averages hide failures across query types, and which examples are worth turning into regression tests?
+- **LLM training and post-training.** How do data mixtures, instruction tuning, and preference objectives change model behavior?
+- **Reinforcement learning.** When do reward signals improve reasoning or control, and how can evaluation catch shortcuts?
+- **Agent systems.** How can agents use tools, carry state across long tasks, and recover from failed steps? Which failures belong in a regression harness?
 
 ## Tools and techniques
 
 | Area | What I use |
 | :--- | :--- |
-| **Languages** | Python, SQL |
-| **ML and evaluation** | Machine learning, deep learning, LLMs, VLMs, reinforcement learning (PPO, GRPO), preference optimization (DPO), time-series forecasting, PyTorch, TensorFlow, scikit-learn, XGBoost, pandas, evaluation harnesses, LLM-as-a-judge, regression benchmarking |
-| **Agentic and LLM** | LLM agents, multi-agent orchestration, agentic and hybrid RAG, GraphRAG, LangGraph, LangChain, LlamaIndex, MCP, LoRA/PEFT fine-tuning, vLLM, SGLang, OpenAI, Claude, Gemini |
-| **Retrieval** | BM25, embeddings, vector search, reciprocal rank fusion, MMR, cross-encoder reranking |
-| **Data and infrastructure** | PostgreSQL, Qdrant, Elasticsearch, Neo4j, MongoDB, FastAPI, asyncio, Celery, Redis, Docker, AWS, OpenTelemetry, Git |
-| **Embodied AI experiments** | LIBERO-Long, action chunking, event-gated temporal memory |
+| **Languages and frameworks** | Python, SQL, PyTorch, TensorFlow, scikit-learn |
+| **LLM development** | Transformer training, pretraining data and objectives, supervised fine-tuning, parameter-efficient adaptation, preference optimization, multimodal models |
+| **Reinforcement learning** | Policy optimization, reward design, rollout evaluation, learning from feedback |
+| **Applied ML and evaluation** | Time-series forecasting, ensemble methods, evaluation harnesses, model-based judging, regression benchmarks |
+| **Agent systems** | Tool calling, multi-agent orchestration, workflow state, context management, MCP integrations |
+| **Retrieval and model serving** | Hybrid search, vector indexing, rank fusion, reranking, inference runtimes, GPU deployment |
+| **Data and infrastructure** | PostgreSQL, vector and search databases, asynchronous APIs, background workers, containers, observability |
 
 ## Research
 
@@ -77,26 +78,9 @@ I’m an AI engineer, builder, and researcher working across the LLM stack. I’
 
 [![Followers](https://img.shields.io/github/followers/Alcatraz2141?style=for-the-badge&label=Followers&color=8d64c5)](https://github.com/Alcatraz2141?tab=followers)
 
-The streak, milestones, and heatmap [refresh daily through GitHub Actions](https://github.com/Alcatraz2141/Alcatraz2141/actions/workflows/refresh-profile-stats.yml). [View live GitHub activity](https://github.com/Alcatraz2141#contribution-graph).
-
-LeetCode: [add username to enable a stats card].
-
 ## Certifications
 
 - Generative AI with Large Language Models, DeepLearning.AI and AWS.
-- Additional certifications and credential links: [add details].
-
-## Positions of responsibility
-
-- [Add role, organization, and dates.]
-
-## Achievements
-
-- [Add awards, talks, or open source milestones.]
-
-## Languages
-
-- [Add spoken languages and proficiency.]
 
 ## Quick links
 
@@ -105,12 +89,10 @@ LeetCode: [add username to enable a stats card].
 - [Email](mailto:ruchirtidke@gmail.com)
 - [Portfolio](https://ruchirtidke.tech)
 - [Résumé (PDF)](https://ruchirtidke.tech/resume.pdf)
-- LeetCode: [add profile if applicable].
-- Support: [add link if applicable].
 
 ## Let’s compare notes
 
-I’d like to hear from people building retrieval evaluations, agent workflows, or experiments around temporal memory for robot policies. If you’re working on one of those, [send me an email](mailto:ruchirtidke@gmail.com) with what you’re building or testing.
+I’d like to hear from people working on language model training, reinforcement learning, or evaluation for agents and robot policies. If you’re working on one of those, [send me an email](mailto:ruchirtidke@gmail.com) with what you’re building or testing.
 
 > “What I cannot create, I do not understand.”
 >
