@@ -31,4 +31,13 @@
 
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=alcatraz1412&show_icons=true&locale=en" alt="alcatraz1412" /></p>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=alcatraz1412&" alt="alcatraz1412" /></p>
+<p align="center">
+  <img width="49%" src="./assets/streak.svg" alt="Current and longest contribution streak">
+</p>
+
+<p align="center">
+  <img width="100%" src="./assets/milestones.svg" alt="GitHub milestones">
+  <img width="100%" src="./assets/activity.svg" alt="GitHub contribution heatmap">
+</p>
+
+The streak, milestones, and heatmap refresh daily. [View GitHub activity](https://github.com/Alcatraz2141#contribution-graph).
