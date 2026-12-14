@@ -8,9 +8,9 @@
 
 ## About me
 
-**AI Engineer · LLM training and post-training · Reinforcement learning · Agent systems**
+**AI Engineer · Language models, reinforcement learning, and model infrastructure**
 
-I build AI systems across model training, evaluation, and deployment. I’m interested in how training data and objectives shape an LLM, how policies improve from feedback, and how to evaluate models once they start taking actions.
+I’m Ruchir Tidke, an AI engineer at StringifyAI. I work on language model training, evaluation, and inference, and build the infrastructure to run experiments and serve models in production. My reinforcement learning work centres on policy optimisation and rollout evaluation. I look at how policies change in response to rewards, then test whether those changes improve performance across tasks. I apply that approach to language model reasoning and to robot policies that need to act on information collected earlier in a task.
 
 [Email](mailto:ruchirtidke@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ruchir-tidke/) · [Portfolio](https://ruchirtidke.tech)
 
@@ -27,8 +27,8 @@ I build AI systems across model training, evaluation, and deployment. I’m inte
 
 ## What I’m exploring
 
-- **LLM training and post-training.** How do data mixtures, instruction tuning, and preference objectives change model behavior?
-- **Reinforcement learning.** When do reward signals improve reasoning or control, and how can evaluation catch shortcuts?
+- **LLM fine-tuning and evaluation.** I prepare instruction-tuning datasets and adapt models with LoRA. I also build matched benchmarks for local and hosted models that measure factual support, inference latency, and generation failures.
+- **Reinforcement learning and robot policies.** I work on policy optimization and rollout evaluation. In my robot-learning experiments, I compare vision-language-action policies under matched conditions to test whether retaining selected observations helps a robot complete a task.
 - **Agent systems.** How can agents use tools, carry state across long tasks, and recover from failed steps? Which failures belong in a regression harness?
 
 ## Tools and techniques
